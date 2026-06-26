@@ -4,7 +4,7 @@ class Program
 {
     public static void Main(string[] args)
     {
-        // Algoritimo de dizer qual numero é maior
+        // Algoritimo de dizer se é maior de idade
 
         for (int count = 0; count < 10; count++)
         {
