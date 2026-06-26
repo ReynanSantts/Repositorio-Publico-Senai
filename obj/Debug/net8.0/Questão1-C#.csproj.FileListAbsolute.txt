@@ -1,0 +1,14 @@
+C:\Users\aluno.den\Questão1-C#\bin\Debug\net8.0\Questão1-C#.exe
+C:\Users\aluno.den\Questão1-C#\bin\Debug\net8.0\Questão1-C#.deps.json
+C:\Users\aluno.den\Questão1-C#\bin\Debug\net8.0\Questão1-C#.runtimeconfig.json
+C:\Users\aluno.den\Questão1-C#\bin\Debug\net8.0\Questão1-C#.dll
+C:\Users\aluno.den\Questão1-C#\bin\Debug\net8.0\Questão1-C#.pdb
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.AssemblyInfoInputs.cache
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.AssemblyInfo.cs
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.csproj.CoreCompileInputs.cache
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.dll
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\refint\Questão1-C#.dll
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.pdb
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\Questão1-C#.genruntimeconfig.cache
+C:\Users\aluno.den\Questão1-C#\obj\Debug\net8.0\ref\Questão1-C#.dll
