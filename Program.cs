@@ -17,7 +17,6 @@ class Program
             numeros[1] = int.Parse(Console.ReadLine());
 
 
-
             if (numeros[0] > numeros[1])
             {
                 Console.WriteLine($"O numero {numeros[0]} é maior que {numeros[1]}");
