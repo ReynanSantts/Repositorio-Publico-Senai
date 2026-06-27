@@ -6,20 +6,24 @@ class Program
     {
         // Algoritimo de dizer qual numero é maior
 
-        for (int count = 0; count < 10; count++)
+        int [] numeros = new int[2];
+
+        for (int count = 0; count <3; count++)
         {
             Console.WriteLine($"Verificação {count+1}");
-            Console.WriteLine("Digite o 1° numero");
-            int numero1 = int.Parse(Console.ReadLine());
-            Console.WriteLine("Digite o 2° numero");
-            int numero2 = int.Parse(Console.ReadLine());
+            Console.WriteLine("Digite o primeiro numero: ");
+            numeros[0] = int.Parse(Console.ReadLine());
+            Console.WriteLine("Digite o segundo numero: ");
+            numeros[1] = int.Parse(Console.ReadLine());
 
-            if (numero1 > numero2)
+
+
+            if (numeros[0] > numeros[1])
             {
-                Console.WriteLine($"O numero {numero1} é maior que {numero2}");
+                Console.WriteLine($"O numero {numeros[0]} é maior que {numeros[1]}");
             }
-            else if (numero2 > numero1) {
-                Console.WriteLine($"O numero {numero2} é maior que o {numero1}");
+            else if (numeros[1] > numeros[0]) {
+                Console.WriteLine($"O numero {numeros[1]} é maior que o {numeros[0]}");
             }
             else
             {
